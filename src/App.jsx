@@ -68,7 +68,7 @@ function fmtDay(dateStr, i) {
 }
 
 // ─── Recent searches (localStorage) ──────────────────────────────────────────
-const RECENTS_KEY = 'skypulse_recents'
+const RECENTS_KEY = 'zephyr_recents'
 
 function loadRecents() {
   try { return JSON.parse(localStorage.getItem(RECENTS_KEY)) ?? [] } catch { return [] }
@@ -285,7 +285,7 @@ export default function App() {
         <header className="header">
           <div className="logo">
             <span className="logo-icon">🌐</span>
-            <span className="logo-text">SkyPulse</span>
+            <span className="logo-text">Zephyr</span>
           </div>
           <div className="unit-toggle">
             <button
